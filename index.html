@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!--
+  【著作權聲明】
+  演講簡報
+  Copyright © 2026 詹宗龍（臺中明道中學）. All rights reserved.
+  本網頁之程式碼、版面與教案設計著作權屬詹宗龍所有，僅供非營利之教育教學使用。
+  未經著作權人書面授權，不得重製、改作、散布或修改本網頁之全部或一部分。
+-->
+<html lang="zh-Hant"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="詹宗龍（臺中明道中學）">
+<meta name="copyright" content="© 2026 詹宗龍（臺中明道中學）。保留一切權利。">
+<title>演講簡報</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23FFD400'/%3E%3Ctext x='32' y='46' font-size='38' font-weight='900' text-anchor='middle' fill='%23111'%3E講%3C/text%3E%3C/svg%3E">
+<style>
+:root{--k:#111111;--y:#FFD400;--w:#FFFFFF}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--k);color:var(--w);font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}
+header{display:flex;align-items:center;gap:12px;padding:10px clamp(12px,2vw,32px);border-bottom:4px solid var(--y)}
+h1{margin:0;color:var(--y);font-size:clamp(24px,3vw,44px);white-space:nowrap}
+main{flex:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(14px,2vw,32px);padding:clamp(14px,2vw,32px);align-content:start}
+article{display:flex;flex-direction:column;background:var(--w);color:var(--k);border-top:10px solid var(--y);border-radius:14px;padding:clamp(18px,2.2vw,40px)}
+p,h2{margin:0}
+.d{font-size:clamp(17px,1.5vw,26px);font-weight:700}
+h2{font-size:clamp(25px,2.9vw,52px);line-height:1.3;margin:.2em 0;text-wrap:balance}
+.t{font-size:clamp(18px,1.7vw,30px);line-height:1.6;text-wrap:balance}
+.b{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto;padding-top:1.2em}
+.b a{flex:1;text-align:center;white-space:nowrap;background:var(--y);color:var(--k);font-weight:900;text-decoration:none;font-size:clamp(19px,1.8vw,32px);padding:.55em .8em;border-radius:10px}
+.b a:hover,.b a:focus-visible{background:var(--k);color:var(--y);outline:none}
+footer{padding:10px clamp(12px,2vw,32px);text-align:right;font-size:14px}
+</style><style>/*TBTNS*/
+/* 標配3鈕（房子、全螢幕、QR code）：只放圖示、無外框 */
+.tbtns{display:flex;gap:6px;flex:0 0 auto;margin-left:auto;line-height:1}
+.tbtns.float{position:fixed;top:8px;right:8px;z-index:2147483645;background:rgba(17,17,17,.85);border-radius:10px;padding:2px}
+.tbtns button{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:36px;height:36px;margin:0;padding:0;background:transparent;color:#fff;border:0;border-radius:8px;cursor:pointer;font-weight:400;-webkit-tap-highlight-color:transparent}
+.tbtns .qi{width:24px;height:24px;color:currentColor}
+.tbtns button:hover,.tbtns button:focus-visible{background:rgba(255,255,255,.18);outline:none}
+#tqrf .ex{display:none}#tqrf.on .en{display:none}#tqrf.on .ex{display:inline}
+@media(max-width:700px){header .in,header{flex-wrap:wrap}header h1{flex:1 1 0;min-width:0;white-space:nowrap;font-size:min(clamp(22px,4vw,32px),calc((100vw - 2*clamp(12px,1.6vw,28px) - 150px) / 7.5))}header p{order:3;flex-basis:100%;min-width:0;white-space:nowrap;font-size:min(14px,calc((100vw - 2*clamp(12px,1.6vw,28px)) / 28.5))}}
+#tqrfull{position:fixed;inset:0;z-index:2147483646;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1vh;background:#fff;color:#111;cursor:pointer;padding:1.5vh 2vw 1vh;box-sizing:border-box;font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}
+#tqrfull[hidden]{display:none}
+#tqrfull .qrimg{width:min(96vw,calc(100vh - 64px));aspect-ratio:1}
+#tqrfull .qrimg svg{display:block;width:100%;height:100%}
+#tqrfull .qrft{width:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:8px}
+#tqrfull .qrh{grid-column:2;font-size:clamp(12px,1.8vh,18px);color:#777;white-space:nowrap}
+#tqrfull .qrc{grid-column:3;justify-self:end;text-align:right;font-size:clamp(11px,1.5vh,14px);color:#888;line-height:1.5;white-space:nowrap}
+@media print{.tbtns,#tqrfull{display:none!important}}
+/*/TBTNS*/</style>
+</head><body>
+<header><h1>演講簡報</h1><!--TBTNS--><div class="tbtns"><button type="button" id="tqrh" title="宗龍的台語課網站" aria-label="宗龍的台語課網站" onclick="window.open('https://sites.google.com/ms.mingdao.edu.tw/tsiam','_blank','noopener')"><svg class="qi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3z"/></svg></button><button type="button" id="tqrf" title="全螢幕" aria-label="全螢幕"><svg class="qi en" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h7v2.5H5.5V10H3zm11 0h7v7h-2.5V5.5H14zM3 14h2.5v4.5H10V21H3zm15.5 0H21v7h-7v-2.5h4.5z"/></svg><svg class="qi ex" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.5 3H10v7H3V7.5h4.5zM14 3h2.5v4.5H21V10h-7zM3 14h7v7H7.5v-4.5H3zm11 0h7v2.5h-4.5V21H14z"/></svg></button><button type="button" id="tqrb" title="全螢幕顯示本網頁 QR code" aria-label="全螢幕顯示本網頁 QR code"><svg class="qi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm8-2h3v3h-3zm3 3h3v3h-3zm3-3h2v3h-2zm-6 6h3v2h-3zm5 0h3v2h-3z"/></svg></button></div><!--/TBTNS-->
+</header>
+<main>
+<article><p class="d">1160109</p><h2>AI 驅動的台語新課堂</h2><p class="t">從點讀、遊戲到講義的完整一課</p><div class="b"><a href="https://cyril-mingdao.github.io/taigi-class-games/combo/YUDA-B1/L1/" target="_blank" rel="noopener">開啟簡報</a></div></article>
+<article><p class="d">1151223</p><h2>我的 AI 工作流</h2><p class="t">用產品經理的眼光做教案</p><div class="b"><a href="ai-workflow-zh/" target="_blank" rel="noopener">華語版</a><a href="ai-workflow-tw/" target="_blank" rel="noopener">台語版</a></div></article>
+</main>
+<footer>© 2026 詹宗龍（臺中明道中學）</footer>
+<!--TQRFULL--><div id="tqrfull" hidden title="點一下關閉"><div class="qrimg"><svg viewBox="0 0 39 39" role="img" aria-label="本網頁 QR code：演講簡報"><rect width="39" height="39" fill="#fff"/><path fill="#000" shape-rendering="crispEdges" d="M10 1h1v1h-1zM13 1h1v1h-1zM15 1h1v1h-1zM19 1h2v1h-2zM22 1h1v1h-1zM24 1h2v1h-2zM27 1h1v1h-1zM11 2h3v1h-3zM15 2h3v1h-3zM20 2h6v1h-6zM29 2h1v1h-1zM9 3h1v1h-1zM12 3h1v1h-1zM14 3h2v1h-2zM19 3h4v1h-4zM26 3h1v1h-1zM9 4h2v1h-2zM13 4h5v1h-5zM19 4h1v1h-1zM21 4h2v1h-2zM24 4h1v1h-1zM26 4h1v1h-1zM29 4h1v1h-1zM13 5h11v1h-11zM25 5h3v1h-3zM12 6h1v1h-1zM14 6h1v1h-1zM17 6h3v1h-3zM21 6h2v1h-2zM26 6h2v1h-2zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM25 7h1v1h-1zM27 7h1v1h-1zM29 7h1v1h-1zM11 8h1v1h-1zM14 8h1v1h-1zM16 8h2v1h-2zM20 8h5v1h-5zM27 8h3v1h-3zM4 9h2v1h-2zM7 9h2v1h-2zM10 9h4v1h-4zM16 9h1v1h-1zM20 9h3v1h-3zM24 9h4v1h-4zM34 9h2v1h-2zM2 10h4v1h-4zM9 10h2v1h-2zM12 10h3v1h-3zM16 10h2v1h-2zM21 10h3v1h-3zM26 10h2v1h-2zM29 10h1v1h-1zM33 10h1v1h-1zM35 10h1v1h-1zM1 11h2v1h-2zM5 11h3v1h-3zM9 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1zM15 11h3v1h-3zM20 11h1v1h-1zM23 11h1v1h-1zM26 11h1v1h-1zM28 11h5v1h-5zM37 11h1v1h-1zM2 12h1v1h-1zM5 12h2v1h-2zM10 12h1v1h-1zM12 12h3v1h-3zM16 12h1v1h-1zM18 12h1v1h-1zM20 12h2v1h-2zM23 12h3v1h-3zM27 12h1v1h-1zM29 12h3v1h-3zM34 12h3v1h-3zM1 13h1v1h-1zM7 13h1v1h-1zM10 13h1v1h-1zM15 13h1v1h-1zM20 13h1v1h-1zM25 13h1v1h-1zM28 13h2v1h-2zM31 13h2v1h-2zM34 13h1v1h-1zM1 14h1v1h-1zM8 14h1v1h-1zM11 14h4v1h-4zM17 14h2v1h-2zM20 14h2v1h-2zM23 14h1v1h-1zM25 14h4v1h-4zM30 14h1v1h-1zM33 14h1v1h-1zM35 14h1v1h-1zM1 15h2v1h-2zM4 15h2v1h-2zM7 15h3v1h-3zM15 15h4v1h-4zM20 15h1v1h-1zM23 15h8v1h-8zM32 15h1v1h-1zM34 15h4v1h-4zM1 16h1v1h-1zM4 16h2v1h-2zM9 16h1v1h-1zM12 16h2v1h-2zM16 16h1v1h-1zM18 16h2v1h-2zM22 16h3v1h-3zM27 16h9v1h-9zM1 17h2v1h-2zM4 17h2v1h-2zM7 17h3v1h-3zM14 17h5v1h-5zM20 17h1v1h-1zM22 17h2v1h-2zM25 17h2v1h-2zM28 17h1v1h-1zM31 17h1v1h-1zM35 17h3v1h-3zM2 18h1v1h-1zM4 18h2v1h-2zM8 18h4v1h-4zM15 18h1v1h-1zM18 18h4v1h-4zM24 18h3v1h-3zM28 18h1v1h-1zM30 18h1v1h-1zM32 18h1v1h-1zM36 18h1v1h-1zM1 19h1v1h-1zM3 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM9 19h1v1h-1zM12 19h2v1h-2zM15 19h4v1h-4zM22 19h2v1h-2zM25 19h6v1h-6zM33 19h1v1h-1zM35 19h1v1h-1zM37 19h1v1h-1zM1 20h2v1h-2zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM14 20h1v1h-1zM16 20h6v1h-6zM23 20h4v1h-4zM28 20h2v1h-2zM31 20h1v1h-1zM34 20h1v1h-1zM2 21h1v1h-1zM6 21h2v1h-2zM12 21h2v1h-2zM15 21h2v1h-2zM21 21h1v1h-1zM23 21h1v1h-1zM25 21h1v1h-1zM27 21h1v1h-1zM29 21h3v1h-3zM33 21h2v1h-2zM36 21h2v1h-2zM2 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM15 22h1v1h-1zM17 22h3v1h-3zM22 22h2v1h-2zM25 22h1v1h-1zM27 22h4v1h-4zM32 22h4v1h-4zM2 23h1v1h-1zM4 23h4v1h-4zM9 23h1v1h-1zM11 23h1v1h-1zM13 23h3v1h-3zM20 23h1v1h-1zM22 23h3v1h-3zM27 23h2v1h-2zM33 23h1v1h-1zM35 23h1v1h-1zM37 23h1v1h-1zM4 24h3v1h-3zM8 24h3v1h-3zM15 24h2v1h-2zM18 24h1v1h-1zM20 24h1v1h-1zM22 24h1v1h-1zM25 24h1v1h-1zM27 24h3v1h-3zM32 24h1v1h-1zM34 24h4v1h-4zM1 25h3v1h-3zM7 25h5v1h-5zM13 25h2v1h-2zM16 25h2v1h-2zM19 25h2v1h-2zM23 25h1v1h-1zM26 25h2v1h-2zM29 25h3v1h-3zM34 25h1v1h-1zM37 25h1v1h-1zM1 26h3v1h-3zM5 26h2v1h-2zM8 26h1v1h-1zM11 26h1v1h-1zM13 26h3v1h-3zM19 26h3v1h-3zM25 26h2v1h-2zM29 26h1v1h-1zM31 26h1v1h-1zM33 26h3v1h-3zM1 27h3v1h-3zM5 27h3v1h-3zM13 27h1v1h-1zM15 27h2v1h-2zM18 27h2v1h-2zM21 27h1v1h-1zM23 27h1v1h-1zM29 27h1v1h-1zM31 27h1v1h-1zM33 27h3v1h-3zM37 27h1v1h-1zM1 28h1v1h-1zM4 28h2v1h-2zM8 28h1v1h-1zM10 28h1v1h-1zM13 28h2v1h-2zM18 28h1v1h-1zM20 28h1v1h-1zM22 28h1v1h-1zM25 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM34 28h3v1h-3zM1 29h1v1h-1zM3 29h1v1h-1zM6 29h2v1h-2zM11 29h3v1h-3zM15 29h1v1h-1zM17 29h1v1h-1zM19 29h1v1h-1zM21 29h4v1h-4zM26 29h1v1h-1zM29 29h7v1h-7zM9 30h3v1h-3zM13 30h1v1h-1zM15 30h1v1h-1zM18 30h2v1h-2zM27 30h1v1h-1zM29 30h1v1h-1zM33 30h3v1h-3zM9 31h1v1h-1zM11 31h3v1h-3zM15 31h1v1h-1zM18 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM26 31h2v1h-2zM29 31h1v1h-1zM31 31h1v1h-1zM33 31h3v1h-3zM37 31h1v1h-1zM10 32h1v1h-1zM15 32h1v1h-1zM17 32h2v1h-2zM20 32h1v1h-1zM23 32h2v1h-2zM26 32h1v1h-1zM28 32h2v1h-2zM33 32h2v1h-2zM36 32h2v1h-2zM9 33h1v1h-1zM11 33h1v1h-1zM13 33h3v1h-3zM17 33h1v1h-1zM21 33h2v1h-2zM24 33h2v1h-2zM27 33h7v1h-7zM9 34h1v1h-1zM12 34h1v1h-1zM14 34h1v1h-1zM17 34h3v1h-3zM26 34h4v1h-4zM31 34h2v1h-2zM34 34h1v1h-1zM10 35h1v1h-1zM12 35h1v1h-1zM16 35h2v1h-2zM20 35h2v1h-2zM25 35h2v1h-2zM32 35h3v1h-3zM36 35h2v1h-2zM10 36h1v1h-1zM13 36h3v1h-3zM17 36h1v1h-1zM20 36h2v1h-2zM23 36h1v1h-1zM27 36h1v1h-1zM30 36h1v1h-1zM32 36h1v1h-1zM35 36h3v1h-3zM12 37h1v1h-1zM15 37h1v1h-1zM17 37h1v1h-1zM19 37h2v1h-2zM22 37h2v1h-2zM25 37h1v1h-1zM27 37h1v1h-1zM29 37h1v1h-1zM31 37h2v1h-2zM34 37h1v1h-1zM37 37h1v1h-1z"/><path fill="#000" fill-rule="evenodd" d="M3.2 1h2.6a2.2 2.2 0 0 1 2.2 2.2v2.6a2.2 2.2 0 0 1 -2.2 2.2h-2.6a2.2 2.2 0 0 1 -2.2 -2.2v-2.6a2.2 2.2 0 0 1 2.2 -2.2zM3.4 2h2.2a1.4 1.4 0 0 1 1.4 1.4v2.2a1.4 1.4 0 0 1 -1.4 1.4h-2.2a1.4 1.4 0 0 1 -1.4 -1.4v-2.2a1.4 1.4 0 0 1 1.4 -1.4zM3.9 3h1.2a0.9 0.9 0 0 1 0.9 0.9v1.2a0.9 0.9 0 0 1 -0.9 0.9h-1.2a0.9 0.9 0 0 1 -0.9 -0.9v-1.2a0.9 0.9 0 0 1 0.9 -0.9zM33.2 1h2.6a2.2 2.2 0 0 1 2.2 2.2v2.6a2.2 2.2 0 0 1 -2.2 2.2h-2.6a2.2 2.2 0 0 1 -2.2 -2.2v-2.6a2.2 2.2 0 0 1 2.2 -2.2zM33.4 2h2.2a1.4 1.4 0 0 1 1.4 1.4v2.2a1.4 1.4 0 0 1 -1.4 1.4h-2.2a1.4 1.4 0 0 1 -1.4 -1.4v-2.2a1.4 1.4 0 0 1 1.4 -1.4zM33.9 3h1.2a0.9 0.9 0 0 1 0.9 0.9v1.2a0.9 0.9 0 0 1 -0.9 0.9h-1.2a0.9 0.9 0 0 1 -0.9 -0.9v-1.2a0.9 0.9 0 0 1 0.9 -0.9zM3.2 31h2.6a2.2 2.2 0 0 1 2.2 2.2v2.6a2.2 2.2 0 0 1 -2.2 2.2h-2.6a2.2 2.2 0 0 1 -2.2 -2.2v-2.6a2.2 2.2 0 0 1 2.2 -2.2zM3.4 32h2.2a1.4 1.4 0 0 1 1.4 1.4v2.2a1.4 1.4 0 0 1 -1.4 1.4h-2.2a1.4 1.4 0 0 1 -1.4 -1.4v-2.2a1.4 1.4 0 0 1 1.4 -1.4zM3.9 33h1.2a0.9 0.9 0 0 1 0.9 0.9v1.2a0.9 0.9 0 0 1 -0.9 0.9h-1.2a0.9 0.9 0 0 1 -0.9 -0.9v-1.2a0.9 0.9 0 0 1 0.9 -0.9z"/><text text-anchor="middle" dominant-baseline="central" font-family='"Microsoft JhengHei","PingFang TC","Noto Sans TC","IansuiHak",sans-serif' font-weight="700" font-size="5.20" fill="#FF0033" stroke="#fff" stroke-width="1.1" stroke-linejoin="round" paint-order="stroke"><tspan x="19.5" y="19.50">演講簡報</tspan></text></svg></div><div class="qrft"><div class="qrh">點一下畫面關閉</div><div class="qrc">© 2026 詹宗龍（臺中明道中學）</div></div></div>
+<script>
+(function(){
+var d=document,de=d.documentElement,b=d.getElementById('tqrb'),fb=d.getElementById('tqrf'),f=d.getElementById('tqrfull'),fs=false;
+function fsEl(){return d.fullscreenElement||d.webkitFullscreenElement;}
+function fsReq(){var r=de.requestFullscreen||de.webkitRequestFullscreen;if(!r)return Promise.reject();var p=r.call(de);return p&&p.then?p:Promise.resolve();}
+function fsExit(){var x=d.exitFullscreen||d.webkitExitFullscreen;if(x&&fsEl()){var p=x.call(d);if(p&&p.catch)p.catch(function(){});}}
+if(fb&&!(de.requestFullscreen||de.webkitRequestFullscreen)){fb.parentNode.removeChild(fb);fb=null;}
+function close(){if(f.hidden)return;f.hidden=true;if(fs)fsExit();fs=false;}
+b.addEventListener('click',function(){f.hidden=false;if(!fsEl())fsReq().then(function(){fs=true;}).catch(function(){});});
+if(fb)fb.addEventListener('click',function(){if(fsEl())fsExit();else fsReq().catch(function(){});});
+f.addEventListener('click',close);
+d.addEventListener('keydown',function(e){if(!f.hidden&&e.key==='Escape')close();});
+function fsc(){var on=!!fsEl(),t=on?'離開全螢幕':'全螢幕';if(fb){fb.classList.toggle('on',on);fb.title=t;fb.setAttribute('aria-label',t);}if(!on&&fs){fs=false;f.hidden=true;}}
+d.addEventListener('fullscreenchange',fsc);d.addEventListener('webkitfullscreenchange',fsc);
+})();
+</script><!--/TQRFULL-->
+</body></html>
